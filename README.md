@@ -91,7 +91,7 @@ PR-8-BLOG/
 ### 1️⃣ Clone the Repository
 
 ```
-git clone <repo-url>
+git clone https://github.com/devanshi78/PR-8-Blog
 cd PR-8-BLOG
 ```
 
