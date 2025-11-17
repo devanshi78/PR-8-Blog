@@ -63,26 +63,6 @@ const blogController = {
             console.log(error.message);
         }
     },
-
-    async updateBlog(req,res){
-        try {
-            const {id} = req.params;
-            const blog = await BlogModel.findById(id)
-            if(req.file){
-                try {
-                   fs.unlinkSync(blog.image); 
-                } catch (error) {
-                    console.log(error.message)
-                }
-                req.body.image = req.file.path;
-            }
-            await BlogModel.findByIdAndUpdate(id,req.body);
-
-            return res.redirect('/get-all-myblogs')
-        } catch (error) {
-            console.log(error.message)
-        }
-    }
 }
 
 export default blogController;
